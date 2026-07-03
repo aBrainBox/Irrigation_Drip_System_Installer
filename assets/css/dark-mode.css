@@ -179,6 +179,10 @@ html[data-theme="dark"] .btn-close {
   filter: invert(1) brightness(2);
 }
 
+html[data-theme="dark"] .section-alt .card {
+  background: var(--surface-1);
+}
+
 @media (prefers-color-scheme: dark) {
   html:not([data-theme]) .card {
     background: var(--surface-0);
@@ -207,5 +211,9 @@ html[data-theme="dark"] .btn-close {
   html:not([data-theme]) .navbar-toggler-icon,
   html:not([data-theme]) .btn-close {
     filter: invert(1) brightness(2);
+  }
+
+  html:not([data-theme]) .section-alt .card {
+    background: var(--surface-1);
   }
 }

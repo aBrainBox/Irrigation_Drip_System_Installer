@@ -1,0 +1,29 @@
+1.Reduce the overall heading font size across the website for better readability and visual balance. 
+2.Add more relevant, high-quality images throughout the Home pages to create a more engaging and visually appealing experience.
+Home1-
+
+Home2-
+
+3.Home1-change hero section image relevant to the theme
+
+4.Home1-Services and testimonial section dark theme the container layout is not visible
+
+5.Home1-Services section add images insted of icons
+
+6.Home2-change hero section image relevant to the content
+
+7.Home2-Services section change layout design and add images and keep visually attractive .
+
+8.Home2-calculator section dont repeat same container desigh insted design moden and visually stunning way
+
+9.Home2-above footer section add section like in home 1 page
+
+10.About-hero section add relevant image and subtext has contrast issue
+
+11.Services-chang hero section image relevant to the theme
+
+12.Gallery-hero section image need to be changed
+
+13.Gallery-2nd row 1st 2 containers add relevant images to the headings
+
+14.Blog-change hero section image relevant to the theme
